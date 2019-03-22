@@ -1,4 +1,4 @@
-MENUS
+## MENUS
 
 X = confirm menu clicks
 
@@ -8,7 +8,7 @@ O =
 
 /\ = back
 
-IN-GAME
+## IN-GAME
 
 X = Talk to towners, attack, pickup items in inventory
 
